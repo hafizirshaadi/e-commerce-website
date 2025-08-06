@@ -1,0 +1,413 @@
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\WebApplication415.dll.config
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\WebApplication415.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\WebApplication415.pdb
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csc.exe
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csc.exe.config
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csc.rsp
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csi.exe
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csi.exe.config
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\csi.rsp
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.AppContext.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Console.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.IO.Compression.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Net.Http.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.ValueTuple.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\vbc.exe
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\vbc.exe.config
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\vbc.rsp
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\VBCSCompiler.exe
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\obj\Debug\WebApplication415.dll
+D:\Temp 2\WebApplication415\WebApplication415\WebApplication415\obj\Debug\WebApplication415.pdb
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\WebApplication415.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\WebApplication415.pdb
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csc.exe
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csi.exe
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Downloads\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+C:\Users\user\Downloads\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+C:\Users\user\Downloads\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\WebApplication415.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\WebApplication415.pdb
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csc.exe
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csi.exe
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Temp\WEB APP\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+D:\Temp\WEB APP\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+D:\Temp\WEB APP\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+D:\Temp\WEB APP\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+D:\Temp\WEB APP\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\WebApplication415.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\WebApplication415.pdb
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csc.exe
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csi.exe
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+C:\Users\user\Downloads\Hafiz Mart - PALING FINAL\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\WebApplication415.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\WebApplication415.pdb
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csc.exe
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csi.exe
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+C:\Users\user\Downloads\Final Project Web App\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\WebApplication415.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\WebApplication415.pdb
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csc.exe
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csi.exe
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+C:\Users\user\Downloads\HAFIZ MART FINAL PROJECT WEBAPLICATION\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\WebApplication415.dll.config
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\WebApplication415.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\WebApplication415.pdb
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csc.exe
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csc.exe.config
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csc.rsp
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csi.exe
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csi.exe.config
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\csi.rsp
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.Managed.Core.targets
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.AppContext.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Collections.Immutable.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Console.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Globalization.Calendars.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Net.Http.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Net.Sockets.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Reflection.Metadata.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.ValueTuple.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Xml.XmlDocument.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\vbc.exe
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\vbc.exe.config
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\vbc.rsp
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\roslyn\VBCSCompiler.exe.config
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.AssemblyReference.cache
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.CoreCompileInputs.cache
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\obj\Debug\HafizMart.csproj.Up2Date
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\obj\Debug\WebApplication415.dll
+E:\SEM 4 UNIKL\WEB APPLICATION DEVELOPMENT\Lab Project\Submit\HafizMart\WebApplication415\obj\Debug\WebApplication415.pdb

@@ -1,0 +1,222 @@
+﻿/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h3, h4 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Form Styles */
+.registration-form, .login-register {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+    .login-register p, .registration-form p {
+        margin: 15px 0;
+    }
+
+.input-field {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .submit-button:hover {
+        background-color: #45a049;
+    }
+
+.status-label {
+    display: block;
+    margin-top: 15px;
+    color: red;
+    text-align: center;
+}
+
+/* Column Styles */
+.leftColumn, .rightColumn {
+    width: 48%;
+    float: left;
+    margin: 1%;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.leftColumn {
+    min-width: 300px;
+}
+
+.rightColumn {
+    min-width: 300px;
+}
+
+.dropdown {
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+    .button:hover {
+        background-color: #45a049;
+    }
+
+/* Receipt Styles */
+.receipt {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    width: 50%;
+}
+
+/* GridView Styles */
+.gridview {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.gridview-header {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+.gridview-row, .gridview-alternating-row {
+    border-bottom: 1px solid #ddd;
+}
+
+.gridview-row {
+    background-color: #f9f9f9;
+}
+
+    .gridview-row:hover, .gridview-alternating-row:hover {
+        background-color: #f1f1f1;
+    }
+
+.gridview-alternating-row {
+    background-color: #f1f1f1;
+}
+
+.gridview th, .gridview td {
+    padding: 12px 15px;
+}
+
+.centered-column {
+    text-align: center;
+}
+
+.gridview-pager {
+    background-color: #f9f9f9;
+    padding: 10px;
+    text-align: center;
+}
+
+    .gridview-pager a {
+        margin: 0 5px;
+        padding: 5px 10px;
+        text-decoration: none;
+        color: #333;
+    }
+
+        .gridview-pager a:hover {
+            background-color: #ddd;
+        }
+
+.gridview img {
+    height: 50px;
+    width: auto;
+}
+
+.salesSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.leftColumn, .rightColumn {
+    width: 48%; /* Adjust as needed */
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+.receiptBox {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.gridViewStyle {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+    .gridViewStyle th {
+        background-color: green;
+        color: white;
+        padding: 8px;
+        text-align: left;
+        border: 1px solid #ddd;
+    }
+
+    .gridViewStyle td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+.totalAmountLabel {
+    font-weight: bold;
+    font-size: large;
+}
+
+.totalAmountValue {
+    font-weight: bold;
+    font-size: large;
+}
+
+.roundedAmount {
+    font-weight: bold;
+    font-size: large;
+    color: green; /* Example color */
+}

@@ -1,0 +1,40 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="User.master.cs" Inherits="WebApplication415.User" %>
+
+<%@ Register Src="~/UserControls/LoginStatus.ascx" TagPrefix="uc1" TagName="LoginStatus" %>
+
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div id ="header-banner"><h1 style=" color: white; text-align: center; letter-spacing: 15px;">HAFIZ MART</h1></div>
+        <div>
+            <uc1:LoginStatus runat="server" id="LoginStatus" />
+        </div>
+        <br />
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+    <style>
+        #header-banner {
+            width: 100%;
+            background-color: black;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding-left: 5em;
+            padding-right: 5em;
+        }
+    </style>
+</body>
+</html>
